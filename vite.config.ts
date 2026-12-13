@@ -11,7 +11,7 @@ export default defineConfig({
     },
     fmt: {
         printWidth: 120,
-        tabWidth: 4,
+        tabWidth: 2,
         singleQuote: true,
         ignorePatterns: ['**/*.md', 'resources/views/**'],
     },

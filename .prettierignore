@@ -1,0 +1,9 @@
+node_modules/
+public/
+bootstrap/ssr/
+storage/
+resources/views/
+package-lock.json
+**/*.md
+.agents/
+.codex/
